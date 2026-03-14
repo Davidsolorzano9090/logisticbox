@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogisticBox - Tu Casillero de Confianza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e40af;
+            --secondary: #f97316;
+        }
+        .bg-gradient-blue { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-box-open text-blue-700 text-3xl"></i>
+                    <span class="text-2xl font-bold tracking-tight text-blue-900">LogisticBox</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#servicios" class="hover:text-blue-700 transition">Servicios</a>
+                    <a href="#calculadora" class="hover:text-blue-700 transition">Calculadora</a>
+                    <a href="#prealerta" class="hover:text-blue-700 transition">Pre-Alerta</a>
+                    <a href="#contacto" class="hover:text-blue-700 transition">Contacto</a>
+                </div>
+                <button class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-blue text-white py-20 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Importaciones y Exportaciones sin Fronteras</h1>
+            <p class="text-xl mb-8 opacity-90">Tu carga en las mejores manos con LogisticBox.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#calculadora" class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-bold transition transform hover:scale-105">Cotizar Ahora</a>
+                <a href="#prealerta" class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold transition hover:bg-gray-100">Crear Pre-Alerta</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Planes y Servicios -->
+    <section id="servicios" class="py-16 max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Nuestros Planes</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Económico -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-400">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-2xl font-bold text-blue-900">Plan Económico</h3>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded">Marítimo</span>
+                </div>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3"><i class="fas fa-ship text-blue-500"></i> Carga consolidada marítima</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-clock text-blue-500"></i> Entrega en 7 - 10 días</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-box text-blue-500"></i> Caja estándar nacional</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> Ideal para carga pesada</li>
+                </ul>
+                <p class="text-blue-900 font-bold">Tarifa: $2.20 / lb + Impuestos</p>
+            </div>
+
+            <!-- Premium -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-orange-500 scale-105 border-2">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-2xl font-bold text-orange-600">Plan Premium</h3>
+                    <span class="bg-orange-100 text-orange-800 text-sm font-semibold px-3 py-1 rounded">Aéreo</span>
+                </div>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3"><i class="fas fa-plane text-orange-500"></i> Importación/Exportación Express</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-bolt text-orange-500"></i> Entrega en 3 - 4 días hábiles</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-shield-alt text-orange-500"></i> Caja segura y resistente</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> Prioridad en aduana</li>
+                </ul>
+                <p class="text-orange-600 font-bold">Tarifa: $4.00 / lb + Impuestos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora de Cotización -->
+    <section id="calculadora" class="py-16 bg-gray-100 px-4">
+        <div class="max-w-4xl mx-auto bg-white p-8 rounded-3xl shadow-xl">
+            <h2 class="text-3xl font-bold mb-8 text-center text-blue-900"><i class="fas fa-calculator mr-2"></i>Calculadora de Envío</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Inputs -->
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Seleccionar Plan</label>
+                        <select id="plan" class="w-full p-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" onchange="calculate()">
+                            <option value="2.2">Económico (Marítimo - $2.20/lb)</option>
+                            <option value="4.0">Premium (Aéreo - $4.00/lb)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Peso del Paquete (Libras)</label>
+                        <input type="number" id="peso" placeholder="0.00" class="w-full p-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" oninput="calculate()">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Valor Comercial del Producto (USD$)</label>
+                        <input type="number" id="valor" placeholder="0.00" class="w-full p-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" oninput="calculate()">
+                    </div>
+                    
+                    <div class="space-y-3 pt-2">
+                        <label class="flex items-center gap-3 cursor-pointer p-3 rounded-lg hover:bg-gray-50 transition border">
+                            <input type="checkbox" id="seguro" class="w-5 h-5 text-blue-600" onchange="calculate()">
+                            <span class="text-sm font-medium">Seguro Extra (+$3.00 + ISV)</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer p-3 rounded-lg hover:bg-gray-50 transition border">
+                            <input type="checkbox" id="reembolso" class="w-5 h-5 text-blue-600" onchange="calculate()">
+                            <span class="text-sm font-medium">Opción Reembolso (+$5.00 + ISV)</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer p-3 rounded-lg hover:bg-gray-50 transition border">
+                            <input type="checkbox" id="domicilio" class="w-5 h-5 text-blue-600" onchange="calculate()">
+                            <span class="text-sm font-medium">Envío a Domicilio (+$2.00)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Resultados -->
+                <div class="bg-blue-900 text-white p-6 rounded-2xl flex flex-col justify-center">
+                    <h4 class="text-lg font-semibold mb-4 border-b border-blue-700 pb-2">Resumen de Cotización</h4>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between"><span>Costo por Libras:</span><span id="res-libras">$0.00</span></div>
+                        <div class="flex justify-between"><span>Aduana (ISV 15%):</span><span id="res-isv">$0.00</span></div>
+                        <div class="flex justify-between"><span>Extras (Seguro/Reembolso/Envío):</span><span id="res-extras">$0.00</span></div>
+                        <div class="flex justify-between border-t border-blue-700 pt-3 font-bold text-xl">
+                            <span>TOTAL ESTIMADO:</span>
+                            <span id="res-total" class="text-orange-400">$0.00</span>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-[10px] opacity-70">* Los valores de aduana son aproximados basados en el ISV (15%) sobre el valor comercial declarado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Alerta -->
+    <section id="prealerta" class="py-16 max-w-4xl mx-auto px-4">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-gray-800">Sistema de Pre-Alerta</h2>
+            <p class="text-gray-600">Ahorra tiempo notificando tu llegada antes de que el paquete llegue a bodega.</p>
+        </div>
+        
+        <form id="preAlertaForm" class="bg-white shadow-2xl rounded-3xl p-8 border" onsubmit="handleSubmit(event)">
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Nombre Completo</label>
+                    <input type="text" required class="w-full p-3 border rounded-xl bg-gray-50 focus:outline-blue-500">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Número de Tracking</label>
+                    <input type="text" required placeholder="Ej: UPS, FedEx, USPS..." class="w-full p-3 border rounded-xl bg-gray-50 focus:outline-blue-500">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Tienda de Origen</label>
+                    <input type="text" placeholder="Ej: Amazon, Shein..." class="w-full p-3 border rounded-xl bg-gray-50 focus:outline-blue-500">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Subir Comprobante (Factura)</label>
+                    <input type="file" class="w-full p-2 border rounded-xl bg-gray-50 text-sm">
+                </div>
+            </div>
+            <button type="submit" class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-4 rounded-xl transition duration-300 shadow-lg">
+                Enviar Pre-Alerta
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="bg-gray-900 text-white py-16 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div>
+                <div class="flex items-center gap-2 mb-6">
+                    <i class="fas fa-box-open text-orange-500 text-3xl"></i>
+                    <span class="text-2xl font-bold tracking-tight">LogisticBox</span>
+                </div>
+                <p class="text-gray-400">Expertos en logística internacional. Llevamos tus paquetes de Estados Unidos a la puerta de tu casa en Honduras de forma segura.</p>
+            </div>
+            
+            <div>
+                <h4 class="text-xl font-bold mb-6 border-l-4 border-orange-500 pl-4">Información de Contacto</h4>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <i class="fab fa-whatsapp text-green-500 text-xl"></i>
+                        <a href="https://wa.me/50493853258" class="hover:text-orange-400 transition">+504 9385-3258</a>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-envelope text-blue-400"></i>
+                        <a href="mailto:davidsolorzano9090@gmail.com" class="hover:text-orange-400 transition">davidsolorzano9090@gmail.com</a>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-map-marker-alt text-red-500"></i>
+                        <span>Servicio en toda Honduras</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-xl font-bold mb-6 border-l-4 border-orange-500 pl-4">Atención al Cliente</h4>
+                <p class="text-gray-400 italic font-light">"Tu confianza es nuestra prioridad."</p>
+                <div class="mt-6 flex gap-4">
+                    <a href="#" class="text-2xl hover:text-orange-500"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-2xl hover:text-orange-500"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-gray-500 text-sm">
+            © 2023 LogisticBox. Propiedad de David Solórzano.
+        </div>
+    </footer>
+
+    <!-- Modal Success -->
+    <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-[100]">
+        <div class="bg-white p-8 rounded-2xl max-w-sm w-full text-center">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">¡Pre-Alerta Enviada!</h3>
+            <p class="text-gray-600 mb-6">Hemos recibido tu información. Procesaremos tu paquete en cuanto llegue a bodega.</p>
+            <button onclick="toggleModal()" class="bg-blue-600 text-white px-6 py-2 rounded-lg font-bold">Entendido</button>
+        </div>
+    </div>
+
+    <script>
+        function calculate() {
+            const peso = parseFloat(document.getElementById('peso').value) || 0;
+            const valor = parseFloat(document.getElementById('valor').value) || 0;
+            const precioPorLibra = parseFloat(document.getElementById('plan').value);
+            
+            const seguroCheck = document.getElementById('seguro').checked;
+            const reembolsoCheck = document.getElementById('reembolso').checked;
+            const domicilioCheck = document.getElementById('domicilio').checked;
+            
+            const isvRate = 0.15;
+            
+            // 1. Costo por libras (Económico 2.2 o Premium 4.0)
+            const costoLibras = peso * precioPorLibra;
+            
+            // 2. ISV Aduana sobre el valor del producto
+            const impuestoAduana = valor * isvRate;
+            
+            // 3. Extras con su ISV donde aplique
+            let extras = 0;
+            if (seguroCheck) {
+                // $3 + ISV de esos $3
+                extras += 3 + (3 * isvRate);
+            }
+            if (reembolsoCheck) {
+                // $5 + ISV de esos $5
+                extras += 5 + (5 * isvRate);
+            }
+            if (domicilioCheck) {
+                // $2 fijo
+                extras += 2.00;
+            }
+            
+            const total = costoLibras + impuestoAduana + extras;
+            
+            // Actualizar Interfaz
+            document.getElementById('res-libras').innerText = `$${costoLibras.toFixed(2)}`;
+            document.getElementById('res-isv').innerText = `$${impuestoAduana.toFixed(2)}`;
+            document.getElementById('res-extras').innerText = `$${extras.toFixed(2)}`;
+            document.getElementById('res-total').innerText = `$${total.toFixed(2)}`;
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            toggleModal();
+            e.target.reset();
+        }
+
+        function toggleModal() {
+            const modal = document.getElementById('modal');
+            modal.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
